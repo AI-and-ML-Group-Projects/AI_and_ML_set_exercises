@@ -1,0 +1,16 @@
+
+.venv/
+venv
+env/
+projectenv/
+.projectenv/
+
+
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.pt
+*.pth
+
+*$py.class
+.log
