@@ -1,0 +1,4 @@
+,Dataset (MLP),Loss (MLP),Accuracy (%) : MLP
+0,Training,1.0126,63.8022
+1,Validation,1.3281,53.92
+2,Test,1.3208,53.77

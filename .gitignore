@@ -7,10 +7,12 @@ projectenv/
 
 
 data/
-.ipynb_checkpoints/
+*.ipynb_checkpoints/
 __pycache__/
 *.pt
 *.pth
 
 *$py.class
 .log
+
+notebooks/exportResults/.ipynb_checkpoints
