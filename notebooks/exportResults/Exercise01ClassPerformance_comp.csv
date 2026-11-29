@@ -1,0 +1,11 @@
+,Class ,Correct Predictions (MLP),Missclassified (MLP),Recall (%) : MLP
+8,ship,719,281,71.9
+9,truck,640,360,64.0
+6,frog,637,363,63.7
+7,horse,593,407,59.3
+1,automobile,558,442,55.8
+0,airplane,538,462,53.8
+2,bird,474,526,47.4
+3,cat,455,545,45.5
+4,deer,394,606,39.4
+5,dog,369,631,36.9
