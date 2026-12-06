@@ -1,53 +1,64 @@
-# AI_and_ML_set_exercises
-This is the repository for the coursework 1 that includes the set exercises of the module AI and ML 
+# PUSL3123 AI And Machine Learning - Coursework
+This repository contains the virtual enviorment that enables jupyter notebooks to me maintained and executed.
 
-# For devs
-clone the repo and `cd` into the folder 
-inside of the folder `environment.yml` is what contains the reproducable enviorment for the further projects in our module.
+## Project Setup
+The repository provides an `requrement.txt` and `requirements-torch.txt` file for managing dependencies. 
 
-then run these commands on the anaconda prompt :
+We use these files to create a python based virtual enviorment. 
 
-> python -m venv projectenv
+## Prerequisites
+Before starting, ensure that the following are installed:
+- Git
+- Python 3
+- An NVIDIA GPU (Recomended)
 
-this will create a simple python based enviorment
+## 1. Clone The Repository 
 
-> .\projectenv\Scripts\Activate.ps1
+`cd to repository_file`
+open a terminal and change directory to the folder that contains requrement.txt files and notebooks.
 
-Now activate the above created enviorment 
+## 2. Create and Activate a virtual enviorment
 
-![alt text](image.png)
+`python -m venv projectenv`
+Paste this command to the terminal : this will create a virtual enviorment named projectenv.
 
-when the enviorment is activated it would look something like this...
+## 3. Activate the virtual enviorment
+`.\projectenv\Scripts\Activate.ps1`
 
-now upgrade the pip version if needed.
-
-> python -m pip install --upgrade pip
-
-`After install the CUDA driver based pytorch`
-
-> python -m pip install -r requirements-torch.txt --index-url https://download.pytorch.org/whl/cu126 
-
-run this command.
-
-after around 2.6GB download make sure you have downloaded cuda inside the correct enviorment 
-
-then run this : 
-
-> python -m pip install -r requirements.txt
-
-`After all the above executions now the important part ipykernel`
-
-> python -m ipykernel install --user --name pusl3123-a1 --display-name "Python (PUSL3123 A1)"
+After the Enviorment is create we need to activate the specific venv. Paste this command to activte the created the projectenv enviorment.
 
 
-then run jupyter lab 
-> jupyter lab
+## 4. Install the project dependencies
+First, Upgrade pip version : 
+```powershell
+    python -m pip install --upgrade pip
+```
 
+Install the PyTorch suported CUDA 12.6 using provided using the `requirements-torch.txt`
 
-## :) well done enviornment is all set.
+```powershell
+python -m pip install -r requirements-torch.txt --index-url https://download.pytorch.org/whl/cu126
+```
 
-now run the `CUDA_health.notebook`
+Then install the remaining project dependencies:
 
-![alt text](image-1.png)
+```powershell
+python -m pip install -r requirements.txt
+```
 
+## 5. Register the Jupyter kernel
+
+Register the virtual environment as a Jupyter kernel so that it can be selected from JupyterLab:
+
+```powershell
+python -m ipykernel install --user --name pusl3123-a1 --display-name "Python (PUSL3123 A1)"
+```
+
+### 5. Launch JupyterLab
+
+Start JupyterLab from the project directory while the virtual environment is active:
+
+```powershell
+jupyter lab
+```
 
